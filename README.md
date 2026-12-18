@@ -7,6 +7,7 @@
 <p align="center"><strong>Explore the licensing value of private code and data while keeping the originals on your machine.</strong></p>
 
 <p align="center">
+  <a href="https://github.com/jayceowenk/piedmont-scrub/releases/latest">Download</a> ·
   <a href="#try-the-demo">Try the demo</a> ·
   <a href="examples/meridian/dossier.json">Inspect a signed dossier</a> ·
   <a href="docs/operations.md">Operator guide</a> ·
@@ -21,7 +22,7 @@ The CLI runs locally. It measures a repository or dataset, estimates a non-exclu
 
 ## Try the demo
 
-From a checkout of this repository, use Python 3.11 or newer. The wheel includes the React interface and local fonts. Once installed, the default workflow runs offline without a model download, Node.js or a cloud account.
+Choose the [Python wheel or Linux offline kit](https://github.com/jayceowenk/piedmont-scrub/releases/latest) for a ready-made build. To run from source, use Python 3.11 or newer in a checkout of this repository. The wheel includes the React interface and local fonts. Once installed, the default workflow runs offline without a model download, Node.js or a cloud account.
 
 ```bash
 python3 -m venv .venv
