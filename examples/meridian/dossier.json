@@ -1,0 +1,269 @@
+{
+  "payload": {
+    "bytes": 18695,
+    "code": {
+      "avg_depth": 6.93,
+      "classes": 1,
+      "complexity": 13,
+      "copyleft": false,
+      "doc_coverage": 0.4,
+      "functions": 4,
+      "git": {
+        "authors": 3,
+        "bus_factor": 2,
+        "days_30": 6,
+        "days_365": 16,
+        "days_90": 11,
+        "entropy": 0.9965,
+        "span_days": 353
+      },
+      "languages": {
+        "Python": {
+          "blank": 2,
+          "comment_ratio": 0.087,
+          "files": 2,
+          "loc": 23
+        },
+        "SQL": {
+          "blank": 0,
+          "comment_ratio": 0.1667,
+          "files": 1,
+          "loc": 6
+        },
+        "Text": {
+          "blank": 0,
+          "comment_ratio": 0.0833,
+          "files": 2,
+          "loc": 12
+        },
+        "TypeScript": {
+          "blank": 0,
+          "comment_ratio": 0.1818,
+          "files": 1,
+          "loc": 11
+        }
+      },
+      "licenses": [
+        "Apache-2.0",
+        "MIT"
+      ],
+      "loc": 52,
+      "manifests": 1,
+      "max_depth": 16,
+      "nodes_per_line": 6.79,
+      "parse_errors": 0,
+      "symbols": 63,
+      "test_ratio": 0.083
+    },
+    "data": {
+      "cells": 7272,
+      "columns": 15,
+      "disk_bytes": 16929,
+      "inventory": {
+        "CSV": 1,
+        "Parquet": 1
+      },
+      "logical_bytes": 28699,
+      "rows": 1208,
+      "tables": [
+        {
+          "cleanliness": 0.97222,
+          "columns": [
+            {
+              "age_days": null,
+              "distinct_ratio": 1.0,
+              "dtype": "VARCHAR",
+              "entropy": 1.0,
+              "interval_days": null,
+              "null_ratio": 0.0,
+              "span_days": null
+            },
+            {
+              "age_days": null,
+              "distinct_ratio": 1.0,
+              "dtype": "VARCHAR",
+              "entropy": 1.0,
+              "interval_days": null,
+              "null_ratio": 0.0,
+              "span_days": null
+            },
+            {
+              "age_days": null,
+              "distinct_ratio": 1.0,
+              "dtype": "VARCHAR",
+              "entropy": 1.0,
+              "interval_days": null,
+              "null_ratio": 0.0,
+              "span_days": null
+            },
+            {
+              "age_days": null,
+              "distinct_ratio": 1.0,
+              "dtype": "VARCHAR",
+              "entropy": 1.0,
+              "interval_days": null,
+              "null_ratio": 0.0,
+              "span_days": null
+            },
+            {
+              "age_days": null,
+              "distinct_ratio": 1.0,
+              "dtype": "VARCHAR",
+              "entropy": 1.0,
+              "interval_days": null,
+              "null_ratio": 0.0,
+              "span_days": null
+            },
+            {
+              "age_days": null,
+              "distinct_ratio": 0.25,
+              "dtype": "BIGINT",
+              "entropy": 1.0,
+              "interval_days": null,
+              "null_ratio": 0.0,
+              "span_days": null
+            },
+            {
+              "age_days": null,
+              "distinct_ratio": 0.375,
+              "dtype": "VARCHAR",
+              "entropy": 0.98506,
+              "interval_days": null,
+              "null_ratio": 0.0,
+              "span_days": null
+            },
+            {
+              "age_days": 130,
+              "distinct_ratio": 1.0,
+              "dtype": "DATE",
+              "entropy": 1.0,
+              "interval_days": 3.0,
+              "null_ratio": 0.0,
+              "span_days": 21
+            },
+            {
+              "age_days": null,
+              "distinct_ratio": 1.0,
+              "dtype": "BIGINT",
+              "entropy": 1.0,
+              "interval_days": null,
+              "null_ratio": 0.25,
+              "span_days": null
+            }
+          ],
+          "consistency": 1.0,
+          "duplicate_ratio": 0.0,
+          "format": "CSV",
+          "logical_bytes": 815,
+          "parquet_compressed_bytes": null,
+          "parquet_uncompressed_bytes": null,
+          "rows": 8
+        },
+        {
+          "cleanliness": 0.64514,
+          "columns": [
+            {
+              "age_days": null,
+              "distinct_ratio": 1.0,
+              "dtype": "BIGINT",
+              "entropy": 1.0,
+              "interval_days": null,
+              "null_ratio": 0.0,
+              "span_days": null
+            },
+            {
+              "age_days": null,
+              "distinct_ratio": 0.5,
+              "dtype": "VARCHAR",
+              "entropy": 1.0,
+              "interval_days": null,
+              "null_ratio": 0.98667,
+              "span_days": null
+            },
+            {
+              "age_days": 0,
+              "distinct_ratio": 0.10417,
+              "dtype": "DATE",
+              "entropy": 0.99973,
+              "interval_days": 1.0,
+              "null_ratio": 0.0,
+              "span_days": 124
+            },
+            {
+              "age_days": null,
+              "distinct_ratio": 1.0,
+              "dtype": "DECIMAL",
+              "entropy": 1.0,
+              "interval_days": null,
+              "null_ratio": 0.0,
+              "span_days": null
+            },
+            {
+              "age_days": null,
+              "distinct_ratio": 0.00195,
+              "dtype": "VARCHAR",
+              "entropy": 0.91765,
+              "interval_days": null,
+              "null_ratio": 0.14333,
+              "span_days": null
+            },
+            {
+              "age_days": null,
+              "distinct_ratio": 1.0,
+              "dtype": "VARCHAR",
+              "entropy": 0.0,
+              "interval_days": null,
+              "null_ratio": 0.99917,
+              "span_days": null
+            }
+          ],
+          "consistency": 1.0,
+          "duplicate_ratio": 0.0,
+          "format": "Parquet",
+          "logical_bytes": 27884,
+          "parquet_compressed_bytes": 14677,
+          "parquet_uncompressed_bytes": 31528,
+          "rows": 1200
+        }
+      ]
+    },
+    "excluded": 1,
+    "files": 8,
+    "findings": {
+      "ACCOUNT_ID": 24,
+      "AWS_ACCESS_KEY": 1,
+      "CREDIT_CARD": 8,
+      "DB_URI": 1,
+      "EMAIL": 12,
+      "JWT": 1,
+      "PERSON": 10,
+      "PHONE": 8,
+      "SSN": 8,
+      "STRIPE_KEY": 1
+    },
+    "kind": "metadata-valuation/v1",
+    "model_hash": "346795ab92138ab8ed351be5c24bb809894f20bb54c90e9ab507a827c0eef38c",
+    "policy_hash": "4a541e99cd4c5af2ce5fd48733b95a4eacd0593da748ba478255d93ce60e2958",
+    "valuation": {
+      "base": 40453,
+      "factors": {
+        "baseline": 30.0,
+        "copyleft": 0.0,
+        "diversity": 12.0,
+        "freshness": 19.17,
+        "pii": -1.11,
+        "quality": 10.44,
+        "scale": 9.28,
+        "secrets": -17.31,
+        "structure": 11.56
+      },
+      "high": 66747,
+      "low": 24272,
+      "potential": 54666,
+      "score": 74,
+      "tier": "Commercial"
+    }
+  },
+  "public_key": "6c9d0e5bed79741a0b713353b0f7a069a1ca2a409aab2c8d62126389bf88aebf",
+  "signature": "12e388c16e3894d74424323debafcf7efe042ad017fdd2ef942afa0fdffa81ed5d2fef49159ddda26481b8dc55a535e43b341300671bcdc06caac51f66cf5709"
+}

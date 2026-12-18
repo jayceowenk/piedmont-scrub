@@ -1,0 +1,13 @@
+# Piedmont Scrub • trust boundaries
+
+One process owns a local DuckDB ledger. CLI and authenticated review routes call the same services. No daemon, hosted model, extension download, external font or analytics component is required.
+
+1. **Acquire.** Discovery walks regular files only. Ignore rules, VCS internals, state and unsupported binaries stay outside the export inventory. A per-file snapshot binds analysis to a SHA-256 digest. Git contributes only time aggregates and concentration statistics from hashed identities.
+2. **Analyze locally.** Tree-sitter provides syntax regions and complexity. DuckDB computes column and duplicate statistics over local tables. SQLite uses the standard library bridge. Recognizers merge AST/context, field, pattern, checksum and entropy evidence with optional local Presidio NLP. The planner emits non-overlapping character intervals and keyed replacements.
+3. **Separate outputs.** Only a closed, typed metrics projection and fixed valuation factors cross the dossier boundary. No path, identifier, free-form note, column label or example is a reporting dimension. Canonical JSON is signed with Ed25519. A second pass checks serialized output including the HTML brief against private evidence before publication. The review ledger alone retains original spans, proposed edits, policy, run key, inventory and decision history.
+4. **Review.** FastAPI listens on IPv4 loopback. A fresh fragment token authenticates API calls. React renders text as data. Ledger transactions serialize decisions and record their history. Scenarios never modify signed numbers.
+5. **Release.** Check gates, reopen only inventoried inputs, compare digests, apply edits in reverse offset order, reparse syntax and rebuild tables in private staging. Publish the completed directory with a signed file inventory and decision summary. Verification validates the envelope, signer and entire file set offline.
+
+## Threat model
+
+Protect against accidental disclosure, cross-site requests, stale approvals, source overwrite, SQL/path injection from untrusted names and undetected artifact changes. Treat inputs as data and never run their code, hooks or database triggers. Trust the host, installed packages, optional model, operator, local disk and key distribution. Require a stable offline snapshot and a private working directory. This tool cannot defend against a hostile local administrator, concurrent filesystem races, parser vulnerabilities, resource exhaustion, inference from small populations or false-negative detectors. A signature establishes integrity. Signer identity requires a separately trusted public key. Only dossiers are intended for automatic sharing. Export names, retained false positives and business data require human clearance.

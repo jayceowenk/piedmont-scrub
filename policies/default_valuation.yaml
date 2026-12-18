@@ -1,0 +1,21 @@
+# Each readiness weight is a maximum contribution in points.
+baseline: 30
+scale: 12
+structure: 12
+quality: 14
+freshness: 20
+diversity: 12
+secret_penalty: 18
+pii_penalty: 12
+copyleft_penalty: 15
+# Share of affected units that incurs the entire penalty.
+secret_density: 0.08
+pii_density: 0.6
+institutional: 80
+commercial: 55
+# Indicative USD annual rights per asset portfolio, before readiness.
+minimum_usd: 12000
+usd_per_sqrt_loc: 950
+usd_per_sqrt_cell: 420
+low_multiplier: 0.6
+high_multiplier: 1.65

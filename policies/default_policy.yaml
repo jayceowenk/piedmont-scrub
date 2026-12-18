@@ -1,0 +1,22 @@
+ignore: [".venv", "venv", "node_modules", "dist", "build", "__pycache__", "*.lock", ".cache", ".pytest_cache", ".ruff_cache"]
+confidence: 0.70
+entropy_threshold: 4.1
+# Set to an installed spaCy English package with the nlp extra enabled.
+nlp_model: null
+rules:
+  AWS_ACCESS_KEY: {severity: CRITICAL}
+  STRIPE_KEY: {severity: CRITICAL}
+  JWT: {severity: CRITICAL}
+  DB_URI: {severity: CRITICAL}
+  PRIVATE_KEY: {severity: CRITICAL}
+  SECRET: {severity: HIGH}
+  HIGH_ENTROPY: {severity: HIGH, confidence: 0.75}
+  SSN: {severity: HIGH, strategy: hash_salted}
+  CREDIT_CARD: {severity: HIGH, strategy: mask_partial}
+  IBAN: {severity: HIGH, strategy: tokenize_deterministic}
+  EMAIL: {severity: MEDIUM, strategy: synthetic_surrogate}
+  PHONE: {severity: MEDIUM, strategy: mask_partial}
+  PERSON: {severity: MEDIUM, strategy: synthetic_surrogate}
+  ACCOUNT_ID: {severity: MEDIUM, strategy: tokenize_deterministic}
+  ADDRESS: {severity: MEDIUM}
+  IP_ADDRESS: {severity: LOW}
